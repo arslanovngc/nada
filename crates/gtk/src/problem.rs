@@ -77,7 +77,7 @@ fn describe(p: &Problem) -> Wording {
             icon: "nada-bluetooth-symbolic",
             warn: false,
             title: "No buds paired".into(),
-            body: "Pair your CMF Buds Pro 2 with this computer in Bluetooth Settings, then come back here.".into(),
+            body: "Pair your buds with this computer in Bluetooth Settings, then come back here.".into(),
             note: None,
             detail: None,
             primary: Action::OpenBluetoothSettings,

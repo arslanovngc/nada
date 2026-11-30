@@ -25,7 +25,8 @@ pub struct AboutView {
 }
 
 fn prop_row(icon_name: &str, title: &str) -> adw::ActionRow {
-    let r = adw::ActionRow::builder().title(title).subtitle("–").subtitle_selectable(true).build();
+    // Values come from the buds and BlueZ: show them as plain text, not markup.
+    let r = adw::ActionRow::builder().title(title).subtitle("–").subtitle_selectable(true).use_markup(false).build();
     r.add_css_class("property");
     r.add_prefix(&icon(icon_name, 16));
     r
@@ -97,7 +98,7 @@ impl AboutView {
                     let this = addr.eq_ignore_ascii_case(&a.info.adapter);
                     let state = if d.connected { "Connected" } else { "Not connected" };
                     let sub = if this { format!("This computer · {state}") } else { state.to_string() };
-                    let r = adw::ActionRow::builder().title(&d.name).subtitle(&sub).build();
+                    let r = adw::ActionRow::builder().title(&d.name).subtitle(&sub).use_markup(false).build();
                     r.set_tooltip_text(Some(&addr));
                     let (block, _) = crate::widgets::icon_block(if this { "nada-laptop-symbolic" } else { "nada-phone-symbolic" }, 18);
                     if d.connected {

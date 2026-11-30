@@ -302,9 +302,9 @@ impl Ui {
                 self.device_name.set_label(&name);
                 self.about.borrow_mut().info.name = name.clone();
                 self.update_about();
-                self.toasts.add_toast(adw::Toast::new(&format!("Renamed to {name}")));
+                self.toasts.add_toast(plain_toast(&format!("Renamed to {name}")));
             }
-            Event::Error(e) => self.toasts.add_toast(adw::Toast::new(&e)),
+            Event::Error(e) => self.toasts.add_toast(plain_toast(&e)),
         }
     }
 
@@ -502,7 +502,9 @@ impl Ui {
         let mut gains = [0.0f32; 3];
         for b in bands {
             if let Some(i) = CUSTOM_EQ_BANDS.iter().position(|(idx, _, _)| *idx == b.index) {
-                gains[i] = b.gain_db;
+                if b.gain_db.is_finite() {
+                    gains[i] = b.gain_db.clamp(CUSTOM_EQ_RANGE.0, CUSTOM_EQ_RANGE.1);
+                }
             }
         }
         self.quietly(|| {
@@ -565,6 +567,12 @@ impl Ui {
             }
         }
     }
+}
+
+/// A toast for text that may contain device names or error messages: shown
+/// as plain text, since toast titles are markup by default.
+fn plain_toast(text: &str) -> adw::Toast {
+    adw::Toast::builder().title(text).use_markup(false).build()
 }
 
 pub fn build(app: &adw::Application, commands: async_channel::Sender<Command>) -> (adw::ApplicationWindow, Rc<Ui>) {

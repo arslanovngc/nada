@@ -118,7 +118,7 @@ async fn main() -> Result<()> {
         channel: cli.channel,
     };
     let (mut link, found) = nada_client::connect(&target).await?;
-    eprintln!("connected to {} ({})", found.alias, found.addr);
+    eprintln!("connected to {} ({})", printable(&found.alias), found.addr);
     link.verbose = cli.verbose;
 
     let Some(req) = request else {
@@ -188,9 +188,15 @@ fn print_frame(f: &Result<Frame, proto::FrameError>) {
     }
 }
 
+/// Device names are chosen by whoever owns the device: drop control
+/// characters so a name can't send escape sequences to the terminal.
+fn printable(s: &str) -> String {
+    s.chars().map(|c| if c.is_control() { '\u{FFFD}' } else { c }).collect()
+}
+
 async fn list_devices() -> Result<()> {
     for d in nada_client::list_devices().await? {
-        println!("{}  {}  paired={} connected={}", d.addr, d.name, d.paired, d.connected);
+        println!("{}  {}  paired={} connected={}", d.addr, printable(&d.name), d.paired, d.connected);
         for u in d.uuids {
             println!("    {u}");
         }
