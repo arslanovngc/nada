@@ -9,7 +9,7 @@ repository.workspace = true
 readme = "../../README.md"
 
 [dependencies]
-nada-protocol = { path = "../protocol", version = "0.1.1" }
+nada-protocol = { path = "../protocol", version = "0.1.2" }
 bluer = { version = "0.17", features = ["bluetoothd", "rfcomm"] }
 tokio = { version = "1", features = ["macros", "rt", "io-util", "time"] }
 async-channel = "2"

@@ -5,5 +5,5 @@ members = ["crates/protocol", "crates/client", "crates/cli", "crates/gtk"]
 [workspace.package]
 repository = "https://github.com/arslanovngc/nada"
 edition = "2021"
-version = "0.1.1"
+version = "0.1.2"
 license = "MIT"
