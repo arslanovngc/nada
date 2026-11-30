@@ -7,13 +7,13 @@ touch and Smart dial controls, and device info.
 > Status: built and tested with **CMF Buds Pro 2**. Other Nothing and CMF
 > buds should connect too; anything they don't support is turned off.
 > Every protocol detail is checked against real captures, see
-> [VERIFIED.md](VERIFIED.md).
+> [VERIFIED.md](https://github.com/arslanovngc/nada/blob/main/VERIFIED.md).
 
 Nada talks to the buds directly over Bluetooth Classic (RFCOMM) through BlueZ.
 It is an independent project, not affiliated with or endorsed by Nothing
 Technology Ltd. "Nothing" and "CMF" are trademarks of their owners.
 
-<p align="center"><img src="docs/screenshot.png" alt="Nada window: battery, noise control and equalizer" width="400"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/arslanovngc/nada/main/docs/screenshot.png" alt="Nada window: battery, noise control and equalizer" width="400"></p>
 
 ## Desktop app
 
@@ -66,10 +66,10 @@ cargo build --release
 
 | Crate | What |
 |---|---|
-| [`nada-buds`](crates/cli) | the `nada` command-line tool |
-| [`nada-gtk`](crates/gtk) | the desktop app |
-| [`nada-client`](crates/client) | Bluetooth connection: one-shot requests and a long-lived session |
-| [`nada-protocol`](crates/protocol) | packet framing, CRC and commands; no I/O, usable on its own |
+| [`nada-buds`](https://github.com/arslanovngc/nada/tree/main/crates/cli) | the `nada` command-line tool |
+| [`nada-gtk`](https://github.com/arslanovngc/nada/tree/main/crates/gtk) | the desktop app |
+| [`nada-client`](https://github.com/arslanovngc/nada/tree/main/crates/client) | Bluetooth connection: one-shot requests and a long-lived session |
+| [`nada-protocol`](https://github.com/arslanovngc/nada/tree/main/crates/protocol) | packet framing, CRC and commands; no I/O, usable on its own |
 
 ## Supported devices
 
@@ -82,4 +82,4 @@ Have other Nothing or CMF buds? Please open an issue saying what works.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](https://github.com/arslanovngc/nada/blob/main/LICENSE).
