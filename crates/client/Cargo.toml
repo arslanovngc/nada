@@ -1,0 +1,17 @@
+[package]
+name = "nada-client"
+description = "Bluetooth client for Nothing / CMF buds: one-shot requests and a long-lived session with notifications"
+keywords = ["bluetooth", "earbuds", "rfcomm", "anc"]
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+
+[dependencies]
+nada-protocol = { path = "../protocol", version = "0.1.0" }
+bluer = { version = "0.17", features = ["bluetoothd", "rfcomm"] }
+tokio = { version = "1", features = ["macros", "rt", "io-util", "time"] }
+async-channel = "2"
+anyhow = "1"
+futures = "0.3"

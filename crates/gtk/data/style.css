@@ -1,0 +1,166 @@
+/* Nada: dark, bold, tile-based look.
+ * The accent is the violet from the app icon; change it here. */
+
+@define-color nada_accent #9d8cff;
+@define-color nada_accent_hover #b0a2ff;
+@define-color nada_bg #121212;
+@define-color nada_surface #1b1b1b;
+@define-color nada_surface_hover #262626;
+@define-color nada_surface_high #2e2e2e;
+@define-color nada_text #ffffff;
+@define-color nada_subtle #a7a7a7;
+@define-color nada_warn #ffa53d;
+@define-color nada_low #f15e6c;
+
+/* libadwaita named colors */
+@define-color window_bg_color @nada_bg;
+@define-color window_fg_color @nada_text;
+@define-color view_bg_color @nada_bg;
+@define-color headerbar_bg_color @nada_bg;
+@define-color headerbar_fg_color @nada_text;
+@define-color headerbar_backdrop_color @nada_bg;
+@define-color headerbar_shade_color transparent;
+@define-color card_bg_color @nada_surface;
+@define-color accent_bg_color @nada_accent;
+@define-color accent_color @nada_accent;
+@define-color accent_fg_color #000000;
+
+headerbar { box-shadow: none; }
+
+/* ---------- type ---------- */
+.hero-name { font-size: 1.9em; font-weight: 900; letter-spacing: -0.02em; }
+.hero-status { color: @nada_subtle; font-weight: 600; }
+.status-dot { min-width: 8px; min-height: 8px; border-radius: 999px; background: @nada_accent; }
+.section-title { font-size: 1.3em; font-weight: 800; letter-spacing: -0.01em; }
+.subtle { color: @nada_subtle; }
+.overline { color: @nada_subtle; font-size: 0.78em; font-weight: 800; letter-spacing: 0.08em; }
+.footer { color: alpha(@nada_subtle, 0.7); font-size: 0.85em; }
+
+/* ---------- tiles ---------- */
+.tile {
+  background: @nada_surface;
+  border-radius: 10px;
+  padding: 14px;
+  transition: background 150ms ease;
+}
+button.tile { box-shadow: none; }
+button.tile:hover { background: @nada_surface_hover; }
+button.tile:active { background: @nada_surface_high; }
+button.tile:checked { background: @nada_surface_high; }
+
+/* square icon block, like album art */
+.icon-block {
+  background: @nada_surface_high;
+  border-radius: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  color: @nada_text;
+}
+button.tile:hover .icon-block { background: alpha(@nada_text, 0.12); }
+button.tile:checked .icon-block,
+.icon-block.accent { background: @nada_accent; color: #000; }
+button.tile:checked .tile-title { color: @nada_accent; }
+.tile.compact { padding: 8px 10px; }
+.tile.compact .icon-block { min-width: 36px; min-height: 36px; border-radius: 6px; }
+.tile-title { font-weight: 700; }
+.tile-sub { color: @nada_subtle; font-size: 0.86em; }
+
+/* ---------- battery ---------- */
+.battery { padding: 16px 10px 14px; }
+.battery-percent { font-size: 1.75em; font-weight: 900; letter-spacing: -0.02em; }
+.battery-percent.stale { color: @nada_subtle; }
+.icon-bubble {
+  background: @nada_surface_high;
+  border-radius: 999px;
+  min-width: 40px;
+  min-height: 40px;
+}
+.mirror { -gtk-icon-transform: scaleX(-1); }
+.charging { color: @nada_accent; font-weight: 700; font-size: 0.85em; }
+
+levelbar.thin trough { min-height: 4px; border-radius: 999px; background: alpha(@nada_text, 0.12); padding: 0; border: none; box-shadow: none; }
+levelbar.thin block { border-radius: 999px; min-height: 4px; border: none; }
+levelbar.thin block.filled { background: @nada_accent; }
+levelbar.thin block.low { background: @nada_low; }
+levelbar.thin block.high, levelbar.thin block.full { background: @nada_accent; }
+levelbar.thin block.empty { background: transparent; }
+
+/* ---------- chips (pill toggles) ---------- */
+button.chip {
+  background: @nada_surface_high;
+  color: @nada_text;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-weight: 700;
+  box-shadow: none;
+  min-height: 0;
+}
+button.chip:hover { background: alpha(@nada_text, 0.16); }
+button.chip:checked { background: @nada_text; color: #000; }
+
+/* ---------- equalizer hero ---------- */
+.eq-hero .icon-block { min-width: 64px; min-height: 64px; border-radius: 10px; }
+.eq-name { font-size: 1.35em; font-weight: 900; letter-spacing: -0.01em; }
+.band-value { font-weight: 800; }
+
+/* ---------- pills ---------- */
+button.pill-primary {
+  background: @nada_accent;
+  color: #000;
+  border-radius: 999px;
+  padding: 12px 32px;
+  font-weight: 800;
+  box-shadow: none;
+}
+button.pill-primary:hover { background: @nada_accent_hover; }
+button.pill-primary:disabled { background: alpha(@nada_accent, 0.5); color: alpha(#000, 0.7); }
+button.pill-secondary {
+  background: transparent;
+  color: @nada_text;
+  border-radius: 999px;
+  padding: 11px 28px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px alpha(@nada_text, 0.35);
+}
+button.pill-secondary:hover { box-shadow: inset 0 0 0 1px @nada_text; background: transparent; }
+button.circular-flat { border-radius: 999px; min-width: 34px; min-height: 34px; padding: 0; background: transparent; box-shadow: none; }
+button.circular-flat:hover { background: @nada_surface_high; }
+
+/* ---------- problem page ---------- */
+.problem-bubble { background: @nada_surface_high; border-radius: 999px; min-width: 104px; min-height: 104px; }
+.problem-bubble.warn { color: @nada_warn; background: alpha(@nada_warn, 0.14); }
+.problem-title { font-size: 1.6em; font-weight: 900; letter-spacing: -0.02em; }
+.problem-note { color: @nada_warn; font-weight: 700; }
+.problem-detail {
+  background: @nada_surface;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: @nada_subtle;
+  font-family: monospace;
+  font-size: 0.85em;
+}
+
+/* ---------- small round buttons ---------- */
+button.circular-outline {
+  border-radius: 999px; min-width: 40px; min-height: 40px; padding: 0;
+  background: transparent; box-shadow: inset 0 0 0 1px alpha(@nada_text, 0.35);
+}
+button.circular-outline:hover { box-shadow: inset 0 0 0 1px @nada_text; background: transparent; }
+menubutton.info-dot > button {
+  min-width: 18px; min-height: 18px; padding: 0; border-radius: 999px;
+  background: transparent; box-shadow: none; color: @nada_subtle;
+}
+menubutton.info-dot > button:hover,
+menubutton.info-dot > button:checked { color: @nada_text; background: transparent; }
+menubutton.info-dot image { -gtk-icon-size: 12px; }
+
+/* ---------- custom EQ sliders ---------- */
+scale.band trough { min-height: 4px; border-radius: 999px; background: alpha(@nada_text, 0.14); }
+scale.band highlight { background: @nada_accent; border-radius: 999px; }
+scale.band slider, scale.band.marks-after slider, scale.band.marks-before slider { min-width: 16px; min-height: 16px; margin: -7px; border-radius: 999px; -gtk-icon-source: none; background: @nada_text; box-shadow: none; border: none; }
+scale.band:hover slider { background: @nada_accent_hover; }
+scale.band marks indicator { min-height: 6px; min-width: 1px; background: alpha(@nada_text, 0.35); color: transparent; }
+
+/* noise control modes under the "Noise control" option */
+row.sub-option { padding-left: 24px; }
+row.sub-option .title { color: @nada_subtle; }

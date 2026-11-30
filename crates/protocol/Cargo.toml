@@ -1,0 +1,12 @@
+[package]
+name = "nada-protocol"
+description = "Wire protocol (framing, CRC, commands) for the Nothing / CMF earbud RFCOMM control channel"
+keywords = ["bluetooth", "earbuds", "rfcomm", "anc"]
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+
+[dependencies]
+thiserror = "1"

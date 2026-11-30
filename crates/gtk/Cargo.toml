@@ -1,0 +1,25 @@
+[package]
+name = "nada-gtk"
+description = "GTK4 / libadwaita app to control Nothing / CMF buds from Linux: noise control, EQ, battery, gestures"
+keywords = ["bluetooth", "earbuds", "anc", "gtk", "linux"]
+categories = ["gui", "hardware-support"]
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme = "../../README.md"
+
+[dependencies]
+nada-protocol = { path = "../protocol", version = "0.1.0" }
+nada-client = { path = "../client", version = "0.1.0" }
+gtk = { package = "gtk4", version = "0.9", features = ["v4_14"] }
+adw = { package = "libadwaita", version = "0.7", features = ["v1_5"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time"] }
+async-channel = "2"
+
+[build-dependencies]
+glib-build-tools = "0.20"
+
+[[bin]]
+name = "nada-gtk"
+path = "src/main.rs"

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Nada app icon: an earbud whose sound fades to nothing. Original artwork, MIT. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7b6cf6"/>
+      <stop offset="1" stop-color="#4a3bc4"/>
+    </linearGradient>
+    <linearGradient id="bud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6e3f7"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#1b1350" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <!-- base: rounded square with a darker bottom edge, GNOME style -->
+  <rect x="12" y="14" width="104" height="104" rx="24" fill="#3a2ea3"/>
+  <rect x="12" y="10" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <!-- sound fading out -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="6" transform="translate(-3 0)">
+    <path d="M 78 36 A 22 22 0 0 1 78 68" stroke-opacity="0.75"/>
+    <path d="M 88 28 A 33 33 0 0 1 88 76" stroke-opacity="0.45"/>
+    <path d="M 98 22 A 43 43 0 0 1 98 82" stroke-opacity="0.2"/>
+  </g>
+  <!-- earbud -->
+  <g filter="url(#shadow)">
+    <rect x="38" y="52" width="16" height="46" rx="8" fill="url(#bud)" transform="rotate(-10 46 52)"/>
+    <circle cx="52" cy="50" r="20" fill="url(#bud)"/>
+    <circle cx="62" cy="47" r="9" fill="#2b2366" opacity="0.9"/>
+    <circle cx="62" cy="47" r="4" fill="#7b6cf6"/>
+  </g>
+</svg>

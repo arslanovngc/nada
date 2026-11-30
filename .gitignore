@@ -1,0 +1,6 @@
+/target
+# never commit captures or APKs
+*.apk
+*.log
+*.pcap*
+*.cfa

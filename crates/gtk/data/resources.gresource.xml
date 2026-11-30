@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/io/github/arslanovngc/Nada">
+    <file>style.css</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-adaptive-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-anc-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-bluetooth-off-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-bluetooth-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-bolt-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-case-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-earbud-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-classical-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-custom-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-dirac-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-electronic-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-pop-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-rock-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-eq-vocals-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-off-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-refresh-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-settings-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-transparency-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-warning-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-disconnect-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-info-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-laptop-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-phone-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-strength-high-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-strength-low-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-strength-mid-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/nada-dial-symbolic.svg</file>
+  </gresource>
+</gresources>

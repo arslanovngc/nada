@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Nada
+GenericName=Earbuds Control
+Comment=Noise control, EQ and battery for CMF Buds Pro 2
+Exec=nada-gtk
+Icon=io.github.arslanovngc.Nada
+Terminal=false
+Categories=Settings;HardwareSettings;GTK;
+Keywords=earbuds;headphones;bluetooth;anc;noise;cancelling;equalizer;eq;battery;cmf;
+StartupNotify=true
+SingleMainWindow=true
